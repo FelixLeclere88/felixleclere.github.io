@@ -1,9 +1,3 @@
-/* 
-  PORTFOLIO CONTENT — easy editing
-  Replace the Lorem Ipsum text below with your own descriptions.
-  Keep both "fr" and "en" fields to maintain the bilingual website.
-  You can also change titles, labels, and the feature grouping here.
-*/
 window.PORTFOLIO_CONTENT = {
   flame: {
     title: { fr: "Flame", en: "Flame" },
